@@ -9,3 +9,6 @@ I am learning Python Full Stack Development.
 - CSS
 - JavaScript
 - Python
+- Git
+- GitHub
+- MySQL
