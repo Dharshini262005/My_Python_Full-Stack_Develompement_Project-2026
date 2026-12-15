@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f1ea;
+    color: #263238;
+    line-height: 1.7;
+    padding: 25px;
+}
+header {
+    background: linear-gradient(135deg, #172b4d, #315c70);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px #172b4d30;
+}
+header h1 {
+    font-size: 36px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+header p {
+    color: #d9e8e8;
+    font-size: 17px;
+}
+nav {
+    background: white;
+    text-align: center;
+    padding: 16px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px #00000010;
+}
+nav a {
+    color: #315c70;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+nav a:hover {
+    color: #d97757;
+    border-bottom: 2px solid #d97757;
+}
+main {
+    max-width: 900px;
+    margin: auto;
+}
+section {
+    background: white;
+    padding: 28px;
+    margin-bottom: 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px #26323812;
+    border-left: 5px solid #5b8a8a;
+    transition: transform 0.3s;
+}
+section:hover {
+    transform: translateY(-4px);
+}
+section h2 {
+    color: #315c70;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+#about {
+    border-left-color: #d97757;
+}
+#skills {
+    border-left-color: #8a79a8;
+}
+#education {
+    border-left-color: #5b8a8a;
+}
+#contact {
+    border-left-color: #d2a64a;
+}
+#skills ul {
+    padding-left: 25px;
+}
+
+#skills li {
+    padding: 5px;
+    color: #574d75;
+    font-weight: 500;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    text-align: left;
+}
+th {
+    background: #315c70;
+    color: white;
+    padding: 12px;
+}
+td {
+    padding: 12px;
+    border: 1px solid #dce3e3;
+    background: #f5f8f7;
+}
+tr:hover td {
+    background: #e4eeee;
+}
+#contact a {
+    color: #c36c45;
+    font-weight: bold;
+    text-decoration: none;
+}
+#contact a:hover {
+    text-decoration: underline;
+    color: #8d452b;
+}
+footer {
+    background: #172b4d;
+    color: #e8eeee;
+    text-align: center;
+    padding: 18px;
+    margin-top: 25px;
+    border-radius: 12px;
+    font-size: 14px;
+}
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+     nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+     section {
+        padding: 20px;
+    }
+}
