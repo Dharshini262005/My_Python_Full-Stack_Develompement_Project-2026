@@ -1,0 +1,99 @@
+:root {
+    --primary-color: #243b1e;
+    --secondary-color: #eb2571;
+    --background-color: #f1f5f9;
+    --card-color: white;
+    --text-color: #333;
+    --spacing: 20px;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+header {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+nav {
+    background-color: var(--secondary-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing);
+    padding: var(--spacing);
+}
+.card {
+    background-color: var(--card-color);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.card h2 {
+    color: var(--secondary-color);
+}
+ul {
+    line-height: 2;
+}
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+th {
+    background-color: var(--primary-color);
+    color: white;
+}
+.card a {
+    color: var(--secondary-color);
+}
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+@media screen and (min-width: 601px) {
+     nav {
+        flex-direction: row;
+        justify-content: center;
+    }
+   main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media screen and (min-width: 992px) {
+     main {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 1100px;
+        margin: auto;
+    }
+     header {
+        padding: 40px;
+    }
+}
