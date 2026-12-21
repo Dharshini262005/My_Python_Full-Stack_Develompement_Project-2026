@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f4f9;
+    margin: 0;
+    padding: 25px;
+}
+.container {
+    max-width: 100%;
+    margin: auto;
+}
+h1 {
+    text-align: center;
+    color: #4d1865;
+}
+#studentCount {
+    font-size: 18px;
+    font-weight: bold;
+    color: #333333;
+}
+.table-container {
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 8px;
+}
+table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+th {
+    background-color: #651852;
+    color: #ffffff;
+}
+tr:nth-child(even) {
+    background-color: #eaf7f7;
+}
+.pass {
+    color: green;
+    font-weight: bold;
+}
+.arrear {
+    color: red;
+    font-weight: bold;
+}
+.note {
+    margin-top: 20px;
+    background-color: rgb(16, 91, 110);
+    padding: 12px;
+    border-radius: 8px;
+}
