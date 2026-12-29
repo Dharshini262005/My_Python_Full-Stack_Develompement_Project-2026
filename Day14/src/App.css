@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f5fa;
+  color: #333;
+}
+.app {
+  width: 90%;
+  max-width: 1000px;
+  margin: 35px auto;
+}
+.app h1 {
+  text-align: center;
+  color: #93c02c;
+}
+.subtitle {
+  text-align: center;
+  margin: 10px 0 25px;
+  color: #666;
+}
+.form-container {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 8px #ddd;
+}
+.form-container h2 {
+  margin-bottom: 15px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+textarea {
+  resize: vertical;
+  min-height: 70px;
+}
+.custom-button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  margin-right: 8px;
+}
+.primary {
+  background: #769be0;
+}
+.edit {
+  background: #8f9e09;
+}
+.delete {
+  background: #dc3545;
+}
+.secondary {
+  background: #8b7777;
+}
+.task-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+.task-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #ddd;
+}
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.task-card h3 {
+  color: #207733;
+}
+.task-card p {
+  margin-bottom: 12px;
+  color: #555;
+}
+.task-date {
+  font-size: 13px;
+}
+.card-actions {
+  margin-top: 15px;
+}
+.badge {
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.pending {
+  background: #f1d273;
+  color: #776792;
+}
+.in-progress {
+  background: #d6d8db;
+  color: #e077c1;
+}
+.completed {
+  background: #d8f5df;
+  color: #0fce58;
+}
+.empty-message {
+  padding: 20px;
+  color: #dc3545;
+}
+.task-count {
+  margin-top: 20px;
+  font-weight: bold;
+}
+@media (max-width: 600px) {
+  .task-container {
+    grid-template-columns: 1fr;
+  }
+
+  .task-controls {
+    flex-direction: column;
+  }
+  .card-header {
+    align-items: flex-start;
+  }
+}
