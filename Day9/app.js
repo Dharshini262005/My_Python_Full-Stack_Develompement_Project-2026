@@ -3,7 +3,7 @@ import { calculateStatus,calculateAverage,calculateGrade, calculateTotal } from 
 let tableHeader=`
 <tr>
   <th>ID</th>
-  <th>Studnet Name</th>`;
+  <th>Student Name</th>`;
 subjects.forEach(subject=>{tableHeader+=`<th>${subject}</th>`;
 });
 tableHeader +=`

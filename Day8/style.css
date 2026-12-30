@@ -1,0 +1,23 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+h1 {
+    text-align: center;
+    color: #47e447;
+}
+.product {
+    padding: 12px;
+    margin: 8px 0;
+    background-color: #e5e7eb;
+    border-radius: 5px;
+}

@@ -22,18 +22,21 @@ function fizzBuzz()
 }
 fizzBuzz();
 //Problem 2
-function checkEvenodd()
+function checkEvenodd(n)
 {
-    let n;
-    if(n%2 == 0)
+    if(n % 2 === 0)
     {
         console.log("The given number is even");
     }
-    else{
+    else
+    {
         console.log("The given number is odd");
     }
 }
-checkEvenodd(7)
+checkEvenodd(7);
+checkEvenodd(8);
+checkEvenodd(1);
+checkEvenodd(13);
 //Problem 3
 function largest(a,b,c)
 {
@@ -51,17 +54,17 @@ function largest(a,b,c)
 }
 largest(4,9,2);
 //Problem 4
-function isPrime()
+
+function isPrime(n)
 {
-    let n;
-    if(n<=1)
+    if(n <= 1)
     {
         console.log(false);
         return;
     }
-    for(let i=2;i<=n*n;i++)
+    for(let i = 2; i * i <= n; i++)
     {
-        if(n%i===0)
+        if(n % i === 0)
         {
             console.log(false);
             return;
@@ -69,6 +72,9 @@ function isPrime()
     }
     console.log(true);
 }
+isPrime(7);
+isPrime(8);
+isPrime(1);
 isPrime(13);
 //Problem 5
 function reverseString(str)
