@@ -10,7 +10,7 @@ export function calculateStatus(marks)
 {
     return marks.every(mark=> mark>=40)
     ? "P"
-    : "A"
+    : "RA"
 }
 export function calculateGrade(marks)
 {

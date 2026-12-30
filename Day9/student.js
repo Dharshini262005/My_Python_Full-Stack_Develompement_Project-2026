@@ -9,5 +9,6 @@ export const students=[
     {id:7,name:"Karthika",marks:[45,47,50,55,60]},
     {id:8,name:"Kavya",marks:[90,92,94,89,91]},
     {id:9,name:"Divay",marks:[92,95,90,96,94]},
-    {id:10,name:"Nisha",marks:[50,55,58,52,54]}
+    {id:10,name:"Nisha",marks:[50,55,58,52,54]},
+    {id: 11,name: "Priya",marks: [35, 45, 30, 50, 38]}
 ];

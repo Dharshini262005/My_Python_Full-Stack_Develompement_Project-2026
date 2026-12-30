@@ -1,11 +1,11 @@
 const products = [
-    {name: "Laptop", price: 500000},
+    {name: "Laptop", price: 50000},
     {name: "Mobile", price: 20000},
     {name: "Headphones", price: 1000},
     {name: "Mouse", price: 600},
     {name:"KeyBoard",price:350},
     {name:"Laptop Stand",price:500},
-    {name:"Mose Pad",price:500},
+    {name:"Mouse Pad",price:500},
     {name:"Monitor",price:15000},
     {name:"Webcam",price:2000}
 ];
