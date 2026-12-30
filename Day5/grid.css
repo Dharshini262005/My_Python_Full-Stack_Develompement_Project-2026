@@ -52,3 +52,8 @@ h1 {
         grid-template-columns: 1fr;
     }
 }
+@media (min-width: 601px) and (max-width: 900px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
