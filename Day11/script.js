@@ -13,7 +13,7 @@ function getStudent()
             } 
             else 
                 {
-                reject("Student details not found");
+                reject(new Error("Student details not found"));
             }
         }, 1000);
     });
@@ -34,7 +34,7 @@ function getMarks(studentId)
             } 
             else 
                 {
-                reject("Student marks not found");
+               reject(new Error("Student marks not found"));
 
             }
         }, 1000);

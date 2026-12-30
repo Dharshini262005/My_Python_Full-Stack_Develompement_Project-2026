@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Header from "./components/Header";
 import Sidebar from "./components/Sidebar";
 import Footer from "./components/Footer";
@@ -7,11 +7,15 @@ function App()
 {
   const [activeMenu, setActiveMenu] = useState("Dashboard");
   const [darkMode, setDarkMode] = useState(false);
-  const [tasks, setTasks] = useState([
+  const [tasks, setTasks] = useState(() => {
+  const savedTasks = localStorage.getItem("tasks");
+  return savedTasks ? JSON.parse(savedTasks) : [
     { id: 1, title: "Learn React Fundamentals", completed: false },
     { id: 2, title: "Practice JSX", completed: true },
     { id: 3, title: "Create React Components", completed: false }
-  ]);
+  ];
+});
+ useEffect(() => {localStorage.setItem("tasks", JSON.stringify(tasks));}, [tasks]);
   const [newTask, setNewTask] = useState("");
   function addTask(e) 
   {
@@ -24,21 +28,22 @@ function App()
     const task = 
     {
       id: Date.now(),
-      title: newTask,
+      ttitle: newTask.trim(),
       completed: false
     };
-    setTasks([...tasks, task]);
+    setTasks((prevTasks) => [...prevTasks, task]);
     setNewTask("");
   }
-  function toggleTask(id)
-   {
-    setTasks(tasks.map((task) =>task.id === id? { ...task, completed: !task.completed } : task)
-   );
-  }
-  function deleteTask(id) 
-  {
-    setTasks(tasks.filter((task) => task.id !== id));
-  }
+  function toggleTask(id) {
+  setTasks((prevTasks) =>
+    prevTasks.map((task) => task.id === id ? { ...task, completed: !task.completed }: task )
+  );
+}
+  function deleteTask(id) {
+  setTasks((prevTasks) =>
+    prevTasks.filter((task) => task.id !== id)
+  );
+}
   const totalTasks = tasks.length;
   const completedTasks = tasks.filter((task) => task.completed).length;
   const pendingTasks = totalTasks - completedTasks;
@@ -66,7 +71,7 @@ function App()
                 </div>
               </div>
               <h3 className="section-title">Recent Tasks</h3>
-              {tasks.slice(0, 3).map((task) => (
+              {tasks.slice(-3).reverse().map((task) => (
                 <div className="task-item" key={task.id}>
                   <span>{task.title}</span>
                   <span className={task.completed ? "completed" : "pending"}>

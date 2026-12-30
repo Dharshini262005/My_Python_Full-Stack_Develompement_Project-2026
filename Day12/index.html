@@ -7,17 +7,13 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <h1>GitHub Profile Search</h1>
-        <p>Search any GitHub user</p>
-        <div class="search-box">
-            <input type="text" id="username" placeholder="Enter GitHub username">
-            <button onclick="searchGitHub()">Search</button>
-        </div>
-        <p id="message"></p>
-        <div id="profile"></div>
-        <div id="repositories"></div>
-    </div>
+<form id="searchForm" class="search-box">
+    <input type="text" id="username" placeholder="Enter GitHub username">
+    <button type="submit">Search</button>
+</form>
+<p id="message"></p>
+<div id="profile"></div>
+<div id="repositories"></div>
     <script src="script.js"></script>
 </body>
 </html>
